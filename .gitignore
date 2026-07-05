@@ -1,0 +1,52 @@
+# --- Python & Build Artifacts ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+*.egg-info/
+
+# --- Virtual Environments ---
+venv/
+.venv/
+env/
+.env/
+bin/
+lib/
+include/
+
+# --- Environment Secrets ---
+.env
+.env.local
+.env.*
+
+# --- Databases & Vector Stores ---
+chroma_db/
+chroma.sqlite3
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+
+# --- IDE & OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Logs ---
+*.log
+
+full_project_dump.txt
+
+# --- Databases, Vector Stores & Test Data ---
+chroma_db/
+vector_data/
+ingestion/data/
+ingestion_state.json
+chroma.sqlite3
+*.sqlite
+*.sqlite3
+*.db
+*.bin
